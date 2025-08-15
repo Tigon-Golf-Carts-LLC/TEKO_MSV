@@ -1,0 +1,84 @@
+Replit Website Development Prompt
+Create a complete SEO-optimized website for TEKO Medium Speed Vehicles (tekomsv.com) that ranks for the term "teko medium speed vehicles".
+Website Requirements:
+Domain & SEO Focus:
+
+Target keyword: "teko medium speed vehicles"
+Domain: tekomsv.com
+Implement best SEO practices with proper meta tags, structured data, and keyword optimization
+Mobile-first responsive design
+Fast loading times and clean HTML structure
+
+Home Page Content:
+
+Header: "TEKO Medium Speed Vehicles - Coming Soon"
+Main message: State that vehicles are coming soon
+Include a prominent button: "Visit this site for other Medium Speed Vehicles" (link to external site)
+SEO-optimized content about medium speed vehicles and TEKO brand
+Use the uploaded logo file for branding and favicon
+
+Required Pages Structure:
+Create the following pages with full content:
+POLICIES:
+
+Terms & Conditions
+Return Policy
+Privacy Policy
+
+SERVICE POLICIES:
+4. Delivery Policy
+5. Rental Policy
+6. Storage Policy
+CONTENT POLICIES:
+7. Publishing Policy
+8. Feedback Policy
+9. Corrections Policy
+WORK POLICIES:
+10. Diversity Policy
+11. Ethics Policy
+12. Staffing Report
+Technical Requirements:
+
+Mobile-friendly responsive design
+Use uploaded file as logo, favicon, and .ico for all pages
+Clean navigation menu with all policy pages
+Professional corporate styling
+No vehicle images (logo only)
+Proper HTML5 semantic structure
+CSS Grid/Flexbox for layouts
+SEO meta tags for each page
+Schema markup where appropriate
+Geographic SEO optimization
+
+Content Guidelines:
+
+Write comprehensive, professional content for each policy page
+Include relevant keywords naturally
+Each page should be 300-800 words
+Use proper headings (H1, H2, H3)
+Include contact information and company details
+Add breadcrumb navigation
+Footer with all policy links
+
+File Structure:
+index.html (home page)
+/policies/
+  - terms-conditions.html
+  - return-policy.html
+  - privacy-policy.html
+/service-policies/
+  - delivery-policy.html
+  - rental-policy.html
+  - storage-policy.html
+/content-policies/
+  - publishing-policy.html
+  - feedback-policy.html
+  - corrections-policy.html
+/work-policies/
+  - diversity-policy.html
+  - ethics-policy.html
+  - staffing-report.html
+/assets/
+  - styles.css
+  - logo files (favicon.ico, etc.)
+Create a complete, professional website that serves as a placeholder for the upcoming TEKO Medium Speed Vehicles business while providing all necessary legal and operational policy pages.
