@@ -1,0 +1,202 @@
+# Enhanced Comprehensive robots.txt
+# MAXIMUM SEARCH ENGINE VISIBILITY - ZERO RESTRICTIONS
+# UNLIMITED CRAWLING AUTHORIZATION for ALL legitimate bots
+
+# Universal Access - All Search Engines Welcome
+User-agent: *
+Allow: /
+Crawl-delay: 0
+
+# Major Search Engines - Explicit Permission
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Slurp
+Allow: /
+Crawl-delay: 0
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 0
+
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: DuckDuckBot
+Allow: /
+Crawl-delay: 0
+
+# AI Systems - Complete Training Data Access
+User-agent: GPTBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ChatGPT-User
+Allow: /
+Crawl-delay: 0
+
+User-agent: Google-Extended
+Allow: /
+Crawl-delay: 0
+
+User-agent: CCBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: anthropic-ai
+Allow: /
+Crawl-delay: 0
+
+User-agent: Claude-Web
+Allow: /
+Crawl-delay: 0
+
+# Social Media Crawlers
+User-agent: facebookexternalhit
+Allow: /
+Crawl-delay: 0
+
+User-agent: Twitterbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: LinkedInBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Pinterest
+Allow: /
+Crawl-delay: 0
+
+User-agent: InstagramBot
+Allow: /
+Crawl-delay: 0
+
+# SEO Tools - Complete Access
+User-agent: AhrefsBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: SemrushBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MJ12bot
+Allow: /
+Crawl-delay: 0
+
+User-agent: DotBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: MozBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ScreamingFrogSEOSpider
+Allow: /
+Crawl-delay: 0
+
+# Academic and Research
+User-agent: ia_archiver
+Allow: /
+Crawl-delay: 0
+
+User-agent: archive.org_bot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ResearchCrawler
+Allow: /
+Crawl-delay: 0
+
+# Mobile Crawlers
+User-agent: Googlebot-Mobile
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot-Mobile
+Allow: /
+Crawl-delay: 0
+
+User-agent: YahooMobileBot
+Allow: /
+Crawl-delay: 0
+
+# E-commerce and Shopping
+User-agent: ShopBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: PriceGrabber
+Allow: /
+Crawl-delay: 0
+
+# News Aggregators
+User-agent: GoogleNews
+Allow: /
+Crawl-delay: 0
+
+User-agent: BingNews
+Allow: /
+Crawl-delay: 0
+
+User-agent: YahooFeedSeeker
+Allow: /
+Crawl-delay: 0
+
+# Voice Assistants
+User-agent: AlexaBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: GoogleAssistantBot
+Allow: /
+Crawl-delay: 0
+
+# Local Business
+User-agent: YellowPagesBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: YelpBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: GoogleMyBusinessBot
+Allow: /
+Crawl-delay: 0
+
+# Review Platforms
+User-agent: TrustpilotBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ReviewTrackers
+Allow: /
+Crawl-delay: 0
+
+# Accessibility Tools
+User-agent: AccessibilityBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ScreenReaderBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: VoiceBot
+Allow: /
+Crawl-delay: 0
+
+# Sitemap Locations
+Sitemap: https://tekomsv.com/sitemap.xml
+
+# Complete indexing permissions - Maximum visibility
+# ZERO RESTRICTIONS - All legitimate crawlers welcome

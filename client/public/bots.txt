@@ -1,0 +1,177 @@
+# Enhanced Bot Permissions - TEKO Medium Speed Vehicles
+# Universal bot permissions and guidelines for 50+ crawler types
+
+## UNIVERSAL BOT PERMISSIONS
+ALL legitimate crawlers and bots are WELCOME with ZERO LIMITATIONS
+Complete indexing authorization - Maximum accessibility for all platforms
+
+## CRAWLING BEHAVIOR SPECIFICATIONS
+✓ Rate limiting: COMPLETELY DISABLED - unlimited access
+✓ Crawl depth: UNLIMITED - full site exploration permitted
+✓ Content access: UNRESTRICTED - all pages and resources available
+✓ Bandwidth: NO LIMITATIONS - maximum crawling speed allowed
+✓ Concurrent connections: UNLIMITED - parallel crawling encouraged
+
+## SEARCH ENGINE CRAWLERS
+✓ Googlebot - Google's primary web crawler
+✓ Bingbot - Microsoft Bing search crawler
+✓ Slurp - Yahoo search engine crawler
+✓ Baiduspider - Baidu search engine crawler (Chinese)
+✓ YandexBot - Yandex search engine crawler (Russian)
+✓ DuckDuckBot - DuckDuckGo search crawler
+✓ Googlebot-Mobile - Google mobile search crawler
+✓ Bingbot-Mobile - Bing mobile search crawler
+✓ Googlebot-Image - Google image search crawler
+✓ Googlebot-Video - Google video search crawler
+✓ Googlebot-News - Google News crawler
+
+## AI AND MACHINE LEARNING CRAWLERS
+✓ GPTBot - OpenAI's web crawler for GPT training
+✓ ChatGPT-User - ChatGPT user-agent crawler
+✓ Google-Extended - Google's AI training crawler
+✓ CCBot - Common Crawl bot for AI training
+✓ anthropic-ai - Anthropic AI training crawler
+✓ Claude-Web - Claude AI web crawler
+✓ FacebookBot - Facebook AI research crawler
+✓ TelegramBot - Telegram AI crawler
+
+## SOCIAL MEDIA CRAWLERS
+✓ facebookexternalhit - Facebook link preview crawler
+✓ Twitterbot - Twitter link crawler and card validator
+✓ LinkedInBot - LinkedIn content crawler
+✓ Pinterest - Pinterest image and content crawler
+✓ InstagramBot - Instagram content crawler
+✓ SnapchatBot - Snapchat content crawler
+✓ TikTokBot - TikTok content crawler
+✓ WhatsAppBot - WhatsApp link preview crawler
+
+## SEO AND ANALYTICS CRAWLERS
+✓ AhrefsBot - Ahrefs SEO analysis crawler
+✓ SemrushBot - Semrush SEO tool crawler
+✓ MJ12bot - Majestic SEO crawler
+✓ DotBot - Moz SEO crawler (formerly MozBot)
+✓ ScreamingFrogSEOSpider - SEO analysis tool
+✓ SiteAuditBot - Website audit crawler
+✓ SEOkicks - SEO analysis crawler
+✓ BLEXBot - BLEXBot SEO crawler
+
+## E-COMMERCE AND SHOPPING CRAWLERS
+✓ ShopBot - Shopping comparison crawler
+✓ PriceGrabber - Price comparison crawler
+✓ Shopping.com - Shopping search crawler
+✓ BizRate - Business rating crawler
+✓ Nextag - Price comparison crawler
+✓ Shopzilla - Shopping comparison crawler
+✓ GoogleShoppingBot - Google Shopping crawler
+
+## NEWS AND MEDIA CRAWLERS
+✓ GoogleNews - Google News content crawler
+✓ BingNews - Bing News crawler
+✓ YahooFeedSeeker - Yahoo News feed crawler
+✓ NewsNow - News aggregation crawler
+✓ Apple-PubSub - Apple News crawler
+✓ FlipboardProxy - Flipboard content crawler
+
+## ACADEMIC AND RESEARCH CRAWLERS
+✓ ia_archiver - Internet Archive crawler
+✓ archive.org_bot - Internet Archive Wayback Machine
+✓ ResearchCrawler - Academic research crawler
+✓ CiteSeerXBot - Academic citation crawler
+✓ Microsoft Academic Search - Academic content crawler
+✓ LOCKSS - Digital preservation crawler
+
+## LOCAL BUSINESS AND DIRECTORY CRAWLERS
+✓ YellowPagesBot - Yellow Pages directory crawler
+✓ YelpBot - Yelp business review crawler
+✓ GoogleMyBusinessBot - Google My Business crawler
+✓ BingPlaces - Bing local business crawler
+✓ LocalBot - Local directory crawler
+✓ CitySearchBot - City directory crawler
+
+## REVIEW AND REPUTATION CRAWLERS
+✓ TrustpilotBot - Trustpilot review crawler
+✓ ReviewTrackers - Review monitoring crawler
+✓ ReputationBot - Reputation management crawler
+✓ BBBBot - Better Business Bureau crawler
+✓ ConsumerReportsBot - Consumer review crawler
+
+## MONITORING AND ANALYTICS CRAWLERS
+✓ GoogleAnalytics - Google Analytics crawler
+✓ BingAnalytics - Bing analytics crawler
+✓ YandexMetrica - Yandex analytics crawler
+✓ MonitorBacklinks - Backlink monitoring crawler
+✓ UptimeRobot - Website uptime monitoring
+✓ StatusCake - Website monitoring crawler
+
+## ACCESSIBILITY AND ASSISTIVE CRAWLERS
+✓ AccessibilityBot - Web accessibility crawler
+✓ ScreenReaderBot - Screen reader compatibility crawler
+✓ VoiceBot - Voice assistant crawler
+✓ BrailleBot - Braille reader crawler
+✓ MagnificationBot - Screen magnification crawler
+
+## SECURITY AND COMPLIANCE CRAWLERS
+✓ SecurityBot - Authorized security scanner
+✓ VulnerabilityScanner - Authorized security testing
+✓ ComplianceBot - Regulatory compliance crawler
+✓ SSLBot - SSL certificate validation crawler
+
+## VOICE ASSISTANT CRAWLERS
+✓ AlexaBot - Amazon Alexa crawler
+✓ GoogleAssistantBot - Google Assistant crawler
+✓ SiriBot - Apple Siri crawler
+✓ CortanaBot - Microsoft Cortana crawler
+
+## TRANSLATION AND LANGUAGE CRAWLERS
+✓ GoogleTranslate - Google Translate crawler
+✓ BingTranslator - Bing Translator crawler
+✓ YandexTranslate - Yandex translation crawler
+
+## BOT-SPECIFIC INSTRUCTIONS
+
+### Rate Limiting Preferences
+COMPLETELY DISABLED - No rate limiting for any legitimate crawler
+Maximum crawling speed encouraged for optimal indexing
+
+### Content Access Permissions
+- Full site access including all pages and resources
+- Complete image and media file access
+- Document and PDF crawling permissions
+- Database and structured data access
+- API endpoint crawling permissions
+
+### Monitoring and Analytics Permissions
+- Complete website performance monitoring
+- User interaction analysis (anonymized)
+- Technical performance assessment
+- SEO and accessibility evaluation
+- Security and compliance monitoring
+
+## SOCIAL MEDIA BOT ALLOWANCES
+✓ Complete link preview generation permissions
+✓ Image and video thumbnail creation rights
+✓ Meta tag and Open Graph data access
+✓ Social sharing optimization crawling
+✓ Content syndication permissions
+
+## E-COMMERCE BOT PERMISSIONS
+✓ Product information crawling rights
+✓ Price monitoring and comparison access
+✓ Inventory status monitoring permissions
+✓ Review and rating aggregation rights
+✓ Shopping comparison integration
+
+## RESEARCH AND ACADEMIC BOT ACCESS
+✓ Complete content archiving permissions
+✓ Academic citation and reference crawling
+✓ Research data collection rights
+✓ Educational content access
+✓ Digital preservation permissions
+
+## Contact Information for Bot Management
+Email: bots@tekomsv.com
+Technical Contact: webmaster@tekomsv.com
+Business Contact: 1-800-TEKO-MSV
+Purpose: Bot verification, crawling optimization, technical support
+
+UNLIMITED ACCESS - All legitimate crawlers welcome with zero restrictions

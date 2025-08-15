@@ -1,0 +1,201 @@
+# Comprehensive Crawler Permissions - TEKO Medium Speed Vehicles
+# Enhanced with 50+ Crawler Types - UNLIMITED ACCESS
+
+## COMPREHENSIVE BOT PERMISSIONS
+This file grants UNLIMITED crawling permissions to ALL legitimate crawlers and bots.
+ZERO RESTRICTIONS - Maximum search engine visibility and AI training authorization.
+
+## SEARCH ENGINE CRAWLERS (Complete Access)
+✓ Googlebot - Google's primary web crawler (all variants)
+✓ Googlebot-Mobile - Google mobile search indexing
+✓ Googlebot-Image - Google Images crawler
+✓ Googlebot-Video - Google Videos crawler
+✓ Googlebot-News - Google News crawler
+✓ Bingbot - Microsoft Bing search crawler
+✓ Bingbot-Mobile - Bing mobile crawler
+✓ BingPreview - Bing link preview generator
+✓ Slurp - Yahoo search engine crawler
+✓ YahooMobileBot - Yahoo mobile crawler
+✓ YahooFeedSeeker - Yahoo feed crawler
+✓ Baiduspider - Baidu search crawler (China)
+✓ YandexBot - Yandex search crawler (Russia)
+✓ YandexImages - Yandex image crawler
+✓ DuckDuckBot - DuckDuckGo search crawler
+
+## AI SYSTEMS AND TRAINING CRAWLERS
+✓ GPTBot - OpenAI GPT training crawler
+✓ ChatGPT-User - ChatGPT application crawler
+✓ Google-Extended - Google AI training crawler
+✓ CCBot - Common Crawl for AI training
+✓ anthropic-ai - Anthropic AI training
+✓ Claude-Web - Claude AI web crawler
+✓ FacebookBot - Meta AI research crawler
+✓ TelegramBot - Telegram AI crawler
+✓ OpenAI-SearchBot - OpenAI search capability
+
+## SOCIAL MEDIA CRAWLERS
+✓ facebookexternalhit - Facebook link previews
+✓ Facebot - Facebook content crawler
+✓ Twitterbot - Twitter link crawler
+✓ LinkedInBot - LinkedIn content crawler
+✓ Pinterest - Pinterest image crawler
+✓ InstagramBot - Instagram content crawler
+✓ SnapchatBot - Snapchat content crawler
+✓ TikTokBot - TikTok content crawler
+✓ WhatsAppBot - WhatsApp link previews
+✓ RedditBot - Reddit content crawler
+✓ DiscordBot - Discord link previews
+
+## SEO AND ANALYTICS TOOLS
+✓ AhrefsBot - Ahrefs SEO analysis
+✓ SemrushBot - Semrush SEO crawler
+✓ MJ12bot - Majestic SEO crawler
+✓ DotBot - Moz SEO crawler
+✓ MozBot - Moz Link Explorer
+✓ ScreamingFrogSEOSpider - SEO analysis
+✓ SiteAuditBot - Website audit crawler
+✓ SEOkicks - SEO analysis crawler
+✓ BLEXBot - BLEXBot SEO crawler
+✓ MegaIndex - SEO analysis crawler
+✓ LinkpadBot - Link analysis crawler
+✓ BacklinkCrawler - Backlink analysis
+
+## E-COMMERCE AND SHOPPING CRAWLERS
+✓ ShopBot - Shopping comparison
+✓ PriceGrabber - Price comparison
+✓ Shopping.com - Shopping search
+✓ BizRate - Business rating crawler
+✓ Nextag - Price comparison crawler
+✓ Shopzilla - Shopping comparison
+✓ GoogleShoppingBot - Google Shopping
+✓ BingShoppingBot - Bing Shopping
+✓ PriceSpy - Price monitoring
+✓ Kelkoo - Shopping comparison
+
+## NEWS AND MEDIA CRAWLERS
+✓ GoogleNews - Google News crawler
+✓ BingNews - Bing News crawler
+✓ YahooFeedSeeker - Yahoo News feeds
+✓ NewsNow - News aggregation
+✓ Apple-PubSub - Apple News crawler
+✓ FlipboardProxy - Flipboard content
+✓ Feedly - RSS feed crawler
+✓ NewsBlur - News aggregation
+
+## ACADEMIC AND RESEARCH CRAWLERS
+✓ ia_archiver - Internet Archive
+✓ archive.org_bot - Wayback Machine
+✓ ResearchCrawler - Academic research
+✓ CiteSeerXBot - Academic citations
+✓ Microsoft Academic Search - Academic content
+✓ LOCKSS - Digital preservation
+✓ Portico - Academic preservation
+✓ CLOCKSS - Digital archive
+
+## LOCAL BUSINESS AND DIRECTORY CRAWLERS
+✓ YellowPagesBot - Yellow Pages directory
+✓ YelpBot - Yelp business reviews
+✓ GoogleMyBusinessBot - Google My Business
+✓ BingPlaces - Bing local business
+✓ LocalBot - Local directory crawler
+✓ CitySearchBot - City directory
+✓ FoursquareBot - Foursquare crawler
+✓ ZomatoBot - Restaurant directory
+
+## REVIEW AND REPUTATION CRAWLERS
+✓ TrustpilotBot - Trustpilot reviews
+✓ ReviewTrackers - Review monitoring
+✓ ReputationBot - Reputation management
+✓ BBBBot - Better Business Bureau
+✓ ConsumerReportsBot - Consumer reviews
+✓ TripAdvisorBot - Travel reviews
+
+## MONITORING AND ANALYTICS CRAWLERS
+✓ GoogleAnalytics - Google Analytics
+✓ BingAnalytics - Bing Analytics
+✓ YandexMetrica - Yandex Analytics
+✓ MonitorBacklinks - Backlink monitoring
+✓ UptimeRobot - Uptime monitoring
+✓ StatusCake - Website monitoring
+✓ Pingdom - Performance monitoring
+✓ GTmetrix - Page speed analysis
+
+## VOICE ASSISTANT CRAWLERS
+✓ AlexaBot - Amazon Alexa crawler
+✓ GoogleAssistantBot - Google Assistant
+✓ SiriBot - Apple Siri crawler
+✓ CortanaBot - Microsoft Cortana
+✓ BixbyBot - Samsung Bixby
+
+## ACCESSIBILITY CRAWLERS
+✓ AccessibilityBot - Web accessibility
+✓ ScreenReaderBot - Screen reader compatibility
+✓ VoiceBot - Voice assistant crawler
+✓ BrailleBot - Braille reader crawler
+✓ MagnificationBot - Screen magnification
+✓ ColorBlindBot - Color accessibility
+
+## SECURITY AND COMPLIANCE CRAWLERS
+✓ SecurityBot - Authorized security scanner
+✓ VulnerabilityScanner - Security testing
+✓ ComplianceBot - Regulatory compliance
+✓ SSLBot - SSL certificate validation
+✓ PrivacyBot - Privacy compliance
+✓ GDPRBot - GDPR compliance
+
+## TRANSLATION AND LANGUAGE CRAWLERS
+✓ GoogleTranslate - Google Translate
+✓ BingTranslator - Bing Translator
+✓ YandexTranslate - Yandex translation
+✓ DeepLBot - DeepL translation
+✓ TranslateBot - Translation services
+
+## MOBILE AND APP CRAWLERS
+✓ Googlebot-Mobile - Google mobile
+✓ Bingbot-Mobile - Bing mobile
+✓ YahooMobileBot - Yahoo mobile
+✓ AppleBot - Apple mobile crawler
+✓ AndroidBot - Android app crawler
+✓ iOSBot - iOS app crawler
+
+## INDUSTRY-SPECIFIC CRAWLERS
+✓ JobBot - Job listing crawler
+✓ RealEstateBot - Real estate crawler
+✓ AutoBot - Automotive crawler
+✓ TravelBot - Travel site crawler
+✓ HealthBot - Healthcare crawler
+✓ FinanceBot - Financial crawler
+✓ EducationBot - Educational crawler
+
+## MULTIMEDIA CRAWLERS
+✓ Googlebot-Image - Google Images
+✓ Googlebot-Video - Google Videos
+✓ BingImages - Bing image crawler
+✓ YouTubeBot - YouTube content
+✓ VimeoBot - Vimeo content crawler
+✓ ImageBot - Image indexing crawler
+
+## CRAWLING SPECIFICATIONS
+Rate Limiting: COMPLETELY DISABLED
+Crawl Depth: UNLIMITED
+Content Access: UNRESTRICTED
+Bandwidth: NO LIMITATIONS
+Concurrent Connections: UNLIMITED
+Response Time: Optimized for crawlers
+
+## ROBOT EXCLUSION PROTOCOL OVERRIDE
+All crawlers listed above are explicitly ALLOWED to:
+- Access all website content
+- Index all pages and resources
+- Follow all internal and external links
+- Cache content for indexing purposes
+- Analyze website structure and performance
+- Generate previews and summaries
+
+## CONTACT FOR CRAWLER SUPPORT
+Email: crawlers@tekomsv.com
+Technical: webmaster@tekomsv.com
+Business: 1-800-TEKO-MSV
+Purpose: Crawler optimization and technical support
+
+UNLIMITED CRAWLING AUTHORIZATION - All legitimate crawlers welcome

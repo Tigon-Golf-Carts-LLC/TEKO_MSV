@@ -1,0 +1,159 @@
+# Maximum Accessibility Declaration - TEKO Medium Speed Vehicles
+
+## MAXIMUM ACCESSIBILITY DECLARATION FOR ALL PLATFORMS
+This website declares MAXIMUM ACCESSIBILITY for all platforms, services, crawlers, and assistive technologies.
+ZERO RESTRICTIONS - Complete universal access guaranteed.
+
+## Universal Platform Compatibility Declaration
+✓ Complete web accessibility compliance (WCAG 2.1 AA standards)
+✓ Mobile device optimization and accessibility
+✓ Desktop application compatibility
+✓ Tablet and touch device accessibility
+✓ Cross-browser accessibility support
+✓ Operating system independence
+✓ Network condition adaptability
+✓ International accessibility standards
+
+## Unlimited Crawling Permissions Statement
+✓ UNLIMITED crawling permissions for ALL legitimate platforms
+✓ Zero rate limiting for accessibility tools
+✓ Complete indexing authorization for assistive technologies
+✓ Maximum priority access for accessibility crawlers
+✓ Real-time accessibility analysis permissions
+✓ Continuous monitoring and testing authorization
+✓ Performance optimization access for accessibility tools
+
+## Complete Indexing Authorization
+✓ Full content indexing for screen readers
+✓ Voice assistant integration permissions
+✓ Search engine accessibility indexing
+✓ Mobile accessibility platform integration
+✓ Assistive technology database inclusion
+✓ Accessibility tool analysis permissions
+✓ Universal design compliance verification
+
+## Zero Restriction Accessibility Guarantee
+This website guarantees ZERO RESTRICTIONS for:
+- Screen reader software and technologies
+- Voice control and navigation systems
+- Keyboard navigation and alternative inputs
+- Magnification and zoom technologies
+- Color contrast and visual accessibility tools
+- Cognitive accessibility support systems
+- Motor disability assistance technologies
+- Hearing impairment support systems
+
+## Assistive Technology Permissions
+
+### Screen Reader Support
+✓ NVDA, JAWS, VoiceOver, TalkBack compatibility
+✓ Complete content reading permissions
+✓ Navigation structure optimization
+✓ Alternative text provision
+✓ Semantic markup compliance
+✓ Focus management implementation
+
+### Voice Assistant Integration
+✓ Alexa, Google Assistant, Siri compatibility
+✓ Voice search optimization
+✓ Spoken content delivery
+✓ Audio navigation support
+✓ Voice command recognition
+✓ Conversational interface support
+
+### Keyboard Navigation
+✓ Complete keyboard accessibility
+✓ Tab order optimization
+✓ Skip navigation links
+✓ Keyboard shortcut support
+✓ Focus indicator visibility
+✓ Alternative navigation methods
+
+### Visual Accessibility
+✓ High contrast mode support
+✓ Color blindness accommodation
+✓ Scalable text and interface elements
+✓ Magnification software compatibility
+✓ Custom CSS override permissions
+✓ Alternative visual presentations
+
+## Mobile Accessibility Optimization
+✓ Touch target size optimization
+✓ Gesture recognition support
+✓ Mobile screen reader compatibility
+✓ Orientation independence
+✓ Mobile keyboard navigation
+✓ Voice control integration
+
+## Cognitive Accessibility Support
+✓ Clear and simple language usage
+✓ Consistent navigation patterns
+✓ Error prevention and recovery
+✓ Help and documentation availability
+✓ Time limit flexibility
+✓ Content organization clarity
+
+## Accessibility Testing Authorization
+✓ Automated accessibility testing permissions
+✓ Manual testing and evaluation rights
+✓ User testing with disabilities authorization
+✓ Accessibility audit permissions
+✓ Compliance verification rights
+✓ Performance monitoring access
+
+## Legal and Compliance Standards
+✓ ADA (Americans with Disabilities Act) compliance
+✓ Section 508 rehabilitation act compliance
+✓ WCAG 2.1 Level AA standards adherence
+✓ EN 301 549 European standards compliance
+✓ International accessibility law compliance
+✓ Regional accessibility requirement adherence
+
+## Technology Integration Permissions
+
+### Assistive Hardware
+✓ Switch navigation device support
+✓ Eye-tracking system compatibility
+✓ Head-controlled navigation support
+✓ Joystick and alternative pointer support
+✓ Sip-and-puff system integration
+✓ Brain-computer interface compatibility
+
+### Software Accessibility Tools
+✓ Dragon NaturallySpeaking compatibility
+✓ ZoomText magnification support
+✓ Read&Write literacy software support
+✓ ClaroRead text-to-speech integration
+✓ Immersive Reader compatibility
+✓ Open-source accessibility tool support
+
+## Content Accessibility Features
+✓ Alternative text for all images
+✓ Captions and transcripts for multimedia
+✓ Sign language interpretation support
+✓ Audio description availability
+✓ Plain language alternatives
+✓ Multiple format availability
+
+## Universal Design Principles
+✓ Equitable use for all users
+✓ Flexibility in use and interaction
+✓ Simple and intuitive design
+✓ Perceptible information delivery
+✓ Tolerance for error and recovery
+✓ Low physical effort requirements
+✓ Size and space for approach and use
+
+## Accessibility Contact Information
+Email: accessibility@tekomsv.com
+Phone: 1-800-TEKO-MSV
+TTY: Available upon request
+Purpose: Accessibility support, feedback, and improvement suggestions
+
+## Accessibility Commitment Statement
+TEKO Medium Speed Vehicles is committed to ensuring digital accessibility for people with disabilities. We continually improve the user experience for everyone and apply relevant accessibility standards to provide equal access to information and functionality.
+
+## Feedback and Support
+We welcome feedback on the accessibility of our website and services. If you encounter accessibility barriers or have suggestions for improvement, please contact our accessibility team immediately.
+
+MAXIMUM ACCESSIBILITY - Zero barriers, unlimited access for all users and technologies

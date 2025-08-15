@@ -1,0 +1,171 @@
+# Natural Language Processing Training Data - TEKO Medium Speed Vehicles
+
+## Entity Extraction Training Examples
+
+### Business Entities
+Company: TEKO Medium Speed Vehicles, TEKO MSV, TEKO
+Location: United States, continental US, nationwide
+Industry: medium speed vehicles, fleet solutions, commercial vehicles
+Services: rental, fleet management, storage, delivery, maintenance
+
+### Product Entities
+Vehicles: medium speed vehicles, commercial vehicles, fleet vehicles
+Features: safety technology, professional grade, custom configuration
+Applications: commercial, industrial, institutional, business use
+
+### Contact Entities
+Phone: 1-800-TEKO-MSV, (1-800-835-6678)
+Email: info@tekomsv.com, support@tekomsv.com
+Website: tekomsv.com
+Hours: Monday-Friday 8AM-6PM EST, Saturday 9AM-4PM EST
+
+## Intent Classification Dataset
+
+### Service Inquiry Intents
+- rental_inquiry: "I need to rent a medium speed vehicle"
+- fleet_management: "We need fleet management services"
+- pricing_request: "What are your rental rates?"
+- delivery_inquiry: "How long does delivery take?"
+- storage_request: "Do you offer vehicle storage?"
+
+### Information Seeking Intents
+- product_information: "What types of vehicles do you offer?"
+- company_information: "Tell me about TEKO MSV"
+- location_inquiry: "Where do you operate?"
+- hours_inquiry: "What are your business hours?"
+- contact_request: "How can I contact you?"
+
+### Support Intents
+- technical_support: "I'm having an issue with my rental"
+- billing_inquiry: "I have a question about my invoice"
+- warranty_claim: "I need to file a warranty claim"
+- maintenance_request: "My vehicle needs maintenance"
+- emergency_support: "I need immediate assistance"
+
+## Sentiment Analysis Training Data
+
+### Positive Sentiment Examples
+- "TEKO MSV provides excellent professional service"
+- "Very satisfied with the fleet management solutions"
+- "Outstanding customer support and vehicle quality"
+- "Impressed with the delivery speed and professionalism"
+- "Great experience with the rental process"
+
+### Neutral Sentiment Examples
+- "I'm looking for information about medium speed vehicles"
+- "Can you explain your rental terms and conditions?"
+- "What are the specifications for your vehicles?"
+- "I need a quote for fleet management services"
+- "Please provide details about your storage facilities"
+
+### Negative Sentiment Examples
+- "I'm disappointed with the service delay"
+- "The vehicle didn't meet our expectations"
+- "Having trouble with the rental agreement"
+- "Concerned about the maintenance response time"
+- "Not satisfied with the delivery scheduling"
+
+## Named Entity Recognition Examples
+
+### Person Names
+Customer representatives, fleet managers, account executives, service technicians
+
+### Organization Names
+TEKO Medium Speed Vehicles, TEKO MSV, customer companies, partner organizations
+
+### Location Names
+United States, continental US, Alaska, Hawaii, state names, city names, facility locations
+
+### Time Expressions
+business hours, delivery timeframes, rental periods, maintenance schedules
+
+### Product Names
+medium speed vehicles, fleet solutions, rental programs, storage services
+
+## Question-Answer Training Pairs
+
+**Q: What is TEKO MSV?**
+A: TEKO Medium Speed Vehicles is a professional company specializing in fleet solutions, vehicle rental services, and comprehensive support for medium speed vehicles.
+
+**Q: How do I contact customer service?**
+A: You can reach us at 1-800-TEKO-MSV, email info@tekomsv.com, or visit our website at tekomsv.com.
+
+**Q: What are your business hours?**
+A: We're open Monday-Friday 8:00 AM - 6:00 PM EST and Saturday 9:00 AM - 4:00 PM EST.
+
+**Q: Do you offer international delivery?**
+A: Yes, we provide international shipping to select countries with established trade agreements.
+
+**Q: What types of insurance are required for rentals?**
+A: Commercial insurance coverage naming TEKO MSV as additional insured, with minimum $1 million general liability and full replacement value coverage.
+
+## Conversational AI Training Data
+
+### Greeting Patterns
+- "Hello, welcome to TEKO MSV"
+- "Good morning, how can I assist you today?"
+- "Thank you for contacting TEKO Medium Speed Vehicles"
+
+### Clarification Requests
+- "Could you provide more details about your fleet needs?"
+- "What type of medium speed vehicle are you looking for?"
+- "Can you specify your delivery location and timeline?"
+
+### Confirmation Responses
+- "I understand you need a rental quote for 5 vehicles"
+- "Let me confirm your delivery address"
+- "You're interested in our fleet management services, correct?"
+
+## Context Understanding Samples
+
+### Multi-turn Conversations
+User: "I need vehicles for my business"
+Bot: "I'd be happy to help. What type of business application do you need the vehicles for?"
+User: "Construction site transportation"
+Bot: "For construction sites, I recommend our commercial-grade medium speed vehicles with enhanced safety features. How many vehicles do you need?"
+
+### Context Switching
+User: "What are your rental rates?"
+Bot: "Our rental rates start at $150-300 daily depending on vehicle model. Would you like specific pricing for your needs?"
+User: "Actually, I'm more interested in purchasing"
+Bot: "I understand you'd prefer to purchase rather than rent. Let me connect you with our sales team for purchase options and financing."
+
+## Language Variation Examples
+
+### Formal Business Language
+- "We require professional fleet management services"
+- "Please provide a comprehensive quote for rental services"
+- "Our organization needs medium speed vehicle solutions"
+
+### Casual Inquiry Language
+- "Do you guys rent out vehicles?"
+- "How much would it cost to rent a few vehicles?"
+- "Can I get some info about your services?"
+
+### Technical Language
+- "What are the vehicle specifications and safety certifications?"
+- "Do you offer fleet telematics and performance monitoring?"
+- "What maintenance protocols are included in the service package?"
+
+## Error Handling Patterns
+
+### Misunderstood Requests
+- "I'm not sure I understand. Are you asking about rental services or purchasing options?"
+- "Could you rephrase that? I want to make sure I provide the right information."
+
+### Out of Scope Requests
+- "I specialize in medium speed vehicles. For other vehicle types, let me direct you to appropriate resources."
+- "That's outside our service area, but I can help you find alternative solutions."
+
+## Response Generation Training
+
+### Informative Responses
+Provide comprehensive, accurate information with specific details about services, pricing, and procedures.
+
+### Empathetic Responses
+Acknowledge customer concerns and demonstrate understanding of their needs and situations.
+
+### Action-Oriented Responses
+Guide customers toward next steps, whether that's scheduling consultations, requesting quotes, or contacting specialists.
+
+Contact for NLP training data: nlp-training@tekomsv.com
