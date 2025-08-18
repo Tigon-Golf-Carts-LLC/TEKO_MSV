@@ -16,9 +16,12 @@ export default function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
 
   const TekoLogo = () => (
-    <div className="flex items-center space-x-1">
-      <span className="text-2xl font-bold text-teko-blue">TEKO</span>
-      <span className="text-2xl font-bold text-teko-orange">MSV</span>
+    <div className="flex items-center">
+      <img 
+        src="/teko-logo.png" 
+        alt="TEKO MSV Logo" 
+        className="h-8 w-auto"
+      />
     </div>
   );
 

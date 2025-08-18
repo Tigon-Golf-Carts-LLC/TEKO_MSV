@@ -31,9 +31,12 @@ export default function Home() {
   };
 
   const TekoLogo = () => (
-    <div className="inline-flex items-center space-x-2 bg-white bg-opacity-10 backdrop-blur-sm rounded-lg px-6 py-4">
-      <span className="text-4xl lg:text-5xl font-bold text-white">TEKO</span>
-      <span className="text-4xl lg:text-5xl font-bold text-teko-orange">MSV</span>
+    <div className="inline-flex items-center justify-center bg-white bg-opacity-10 backdrop-blur-sm rounded-lg px-6 py-4">
+      <img 
+        src="/teko-logo.png" 
+        alt="TEKO MSV Logo" 
+        className="h-16 lg:h-20 w-auto"
+      />
     </div>
   );
 
