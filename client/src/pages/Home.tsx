@@ -60,7 +60,7 @@ export default function Home() {
             </p>
             
             <div className="space-y-4 sm:space-y-0 sm:space-x-4 sm:flex sm:justify-center">
-              <Button asChild size="lg" className="bg-teko-orange hover:bg-orange-600 text-white font-semibold transform hover:scale-105 transition-all duration-200">
+              <Button asChild size="lg" className="bg-teko-orange hover:bg-orange-600 text-teko-blue font-semibold transform hover:scale-105 transition-all duration-200">
                 <a href="https://tigongolfcarts.com/inventory" target="_blank" rel="noopener noreferrer">
                   <ExternalLink className="mr-3 h-5 w-5" />
                   Visit this site for other Medium Speed Vehicles
