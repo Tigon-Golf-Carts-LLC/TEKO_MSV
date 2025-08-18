@@ -5,29 +5,93 @@
     <!-- Homepage -->
     <url>
         <loc>https://tekomsv.com/</loc>
-        <lastmod>2024-08-15</lastmod>
+        <lastmod>2024-08-18</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
+    </url>
+    
+    <!-- Main Pages -->
+    <url>
+        <loc>https://tekomsv.com/about</loc>
+        <lastmod>2024-08-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <url>
+        <loc>https://tekomsv.com/services</loc>
+        <lastmod>2024-08-18</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <url>
+        <loc>https://tekomsv.com/fleet</loc>
+        <lastmod>2024-08-18</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    
+    <url>
+        <loc>https://tekomsv.com/contact</loc>
+        <lastmod>2024-08-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://tekomsv.com/pricing</loc>
+        <lastmod>2024-08-18</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://tekomsv.com/safety</loc>
+        <lastmod>2024-08-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://tekomsv.com/faq</loc>
+        <lastmod>2024-08-18</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://tekomsv.com/industries</loc>
+        <lastmod>2024-08-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <url>
+        <loc>https://tekomsv.com/resources</loc>
+        <lastmod>2024-08-18</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.7</priority>
     </url>
     
     <!-- General Policies -->
     <url>
         <loc>https://tekomsv.com/policies/terms-conditions</loc>
-        <lastmod>2024-08-15</lastmod>
+        <lastmod>2024-08-18</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.6</priority>
     </url>
     
     <url>
         <loc>https://tekomsv.com/policies/return-policy</loc>
-        <lastmod>2024-08-15</lastmod>
+        <lastmod>2024-08-18</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.6</priority>
     </url>
     
     <url>
         <loc>https://tekomsv.com/policies/privacy-policy</loc>
-        <lastmod>2024-08-15</lastmod>
+        <lastmod>2024-08-18</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.6</priority>
     </url>
@@ -35,21 +99,21 @@
     <!-- Service Policies -->
     <url>
         <loc>https://tekomsv.com/service-policies/delivery-policy</loc>
-        <lastmod>2024-08-15</lastmod>
+        <lastmod>2024-08-18</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     
     <url>
         <loc>https://tekomsv.com/service-policies/rental-policy</loc>
-        <lastmod>2024-08-15</lastmod>
+        <lastmod>2024-08-18</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     
     <url>
         <loc>https://tekomsv.com/service-policies/storage-policy</loc>
-        <lastmod>2024-08-15</lastmod>
+        <lastmod>2024-08-18</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -57,21 +121,21 @@
     <!-- Content Policies -->
     <url>
         <loc>https://tekomsv.com/content-policies/publishing-policy</loc>
-        <lastmod>2024-08-15</lastmod>
+        <lastmod>2024-08-18</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     
     <url>
         <loc>https://tekomsv.com/content-policies/feedback-policy</loc>
-        <lastmod>2024-08-15</lastmod>
+        <lastmod>2024-08-18</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     
     <url>
         <loc>https://tekomsv.com/content-policies/corrections-policy</loc>
-        <lastmod>2024-08-15</lastmod>
+        <lastmod>2024-08-18</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
@@ -79,21 +143,21 @@
     <!-- Work Policies -->
     <url>
         <loc>https://tekomsv.com/work-policies/diversity-policy</loc>
-        <lastmod>2024-08-15</lastmod>
+        <lastmod>2024-08-18</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     
     <url>
         <loc>https://tekomsv.com/work-policies/ethics-policy</loc>
-        <lastmod>2024-08-15</lastmod>
+        <lastmod>2024-08-18</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>
     
     <url>
         <loc>https://tekomsv.com/work-policies/staffing-report</loc>
-        <lastmod>2024-08-15</lastmod>
+        <lastmod>2024-08-18</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.5</priority>
     </url>

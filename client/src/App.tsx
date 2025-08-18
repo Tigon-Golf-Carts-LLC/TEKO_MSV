@@ -5,6 +5,15 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import Layout from "@/components/Layout";
 import Home from "@/pages/Home";
+import About from "@/pages/About";
+import Services from "@/pages/Services";
+import Fleet from "@/pages/Fleet";
+import Contact from "@/pages/Contact";
+import Pricing from "@/pages/Pricing";
+import Safety from "@/pages/Safety";
+import FAQ from "@/pages/FAQ";
+import Industries from "@/pages/Industries";
+import Resources from "@/pages/Resources";
 import TermsConditions from "@/pages/policies/TermsConditions";
 import ReturnPolicy from "@/pages/policies/ReturnPolicy";
 import PrivacyPolicy from "@/pages/policies/PrivacyPolicy";
@@ -24,6 +33,15 @@ function Router() {
     <Layout>
       <Switch>
         <Route path="/" component={Home} />
+        <Route path="/about" component={About} />
+        <Route path="/services" component={Services} />
+        <Route path="/fleet" component={Fleet} />
+        <Route path="/contact" component={Contact} />
+        <Route path="/pricing" component={Pricing} />
+        <Route path="/safety" component={Safety} />
+        <Route path="/faq" component={FAQ} />
+        <Route path="/industries" component={Industries} />
+        <Route path="/resources" component={Resources} />
         <Route path="/policies/terms-conditions" component={TermsConditions} />
         <Route path="/policies/return-policy" component={ReturnPolicy} />
         <Route path="/policies/privacy-policy" component={PrivacyPolicy} />

@@ -98,14 +98,38 @@ export default function Navigation() {
           </Link>
           
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden md:flex items-center space-x-6">
             <Link href="/" className="text-gray-600 hover:text-teko-blue transition-colors duration-200">
               Home
             </Link>
+            <Link href="/about" className="text-gray-600 hover:text-teko-blue transition-colors duration-200">
+              About
+            </Link>
+            <Link href="/services" className="text-gray-600 hover:text-teko-blue transition-colors duration-200">
+              Services
+            </Link>
+            <Link href="/fleet" className="text-gray-600 hover:text-teko-blue transition-colors duration-200">
+              Fleet
+            </Link>
+            <Link href="/pricing" className="text-gray-600 hover:text-teko-blue transition-colors duration-200">
+              Pricing
+            </Link>
+            <Link href="/safety" className="text-gray-600 hover:text-teko-blue transition-colors duration-200">
+              Safety
+            </Link>
+            <Link href="/industries" className="text-gray-600 hover:text-teko-blue transition-colors duration-200">
+              Industries
+            </Link>
+            <Link href="/faq" className="text-gray-600 hover:text-teko-blue transition-colors duration-200">
+              FAQ
+            </Link>
+            <Link href="/resources" className="text-gray-600 hover:text-teko-blue transition-colors duration-200">
+              Resources
+            </Link>
             <PoliciesDropdown />
-            <a href="#contact" className="text-gray-600 hover:text-teko-blue transition-colors duration-200">
+            <Link href="/contact" className="text-gray-600 hover:text-teko-blue transition-colors duration-200">
               Contact
-            </a>
+            </Link>
           </div>
           
           {/* Mobile Menu */}
@@ -119,6 +143,33 @@ export default function Navigation() {
               <div className="flex flex-col space-y-4 mt-6">
                 <Link href="/" className="text-lg font-medium" onClick={() => setIsOpen(false)}>
                   Home
+                </Link>
+                <Link href="/about" className="text-lg font-medium" onClick={() => setIsOpen(false)}>
+                  About
+                </Link>
+                <Link href="/services" className="text-lg font-medium" onClick={() => setIsOpen(false)}>
+                  Services
+                </Link>
+                <Link href="/fleet" className="text-lg font-medium" onClick={() => setIsOpen(false)}>
+                  Fleet
+                </Link>
+                <Link href="/pricing" className="text-lg font-medium" onClick={() => setIsOpen(false)}>
+                  Pricing
+                </Link>
+                <Link href="/safety" className="text-lg font-medium" onClick={() => setIsOpen(false)}>
+                  Safety
+                </Link>
+                <Link href="/industries" className="text-lg font-medium" onClick={() => setIsOpen(false)}>
+                  Industries
+                </Link>
+                <Link href="/faq" className="text-lg font-medium" onClick={() => setIsOpen(false)}>
+                  FAQ
+                </Link>
+                <Link href="/resources" className="text-lg font-medium" onClick={() => setIsOpen(false)}>
+                  Resources
+                </Link>
+                <Link href="/contact" className="text-lg font-medium" onClick={() => setIsOpen(false)}>
+                  Contact
                 </Link>
                 
                 <div>
@@ -151,9 +202,35 @@ export default function Navigation() {
                   </div>
                 </div>
                 
-                <a href="#contact" className="text-lg font-medium" onClick={() => setIsOpen(false)}>
-                  Contact
-                </a>
+                <div>
+                  <h3 className="text-sm font-medium text-gray-500 uppercase tracking-wide mb-2">Content Policies</h3>
+                  <div className="space-y-2 ml-4">
+                    <Link href="/content-policies/publishing-policy" className="block text-gray-600" onClick={() => setIsOpen(false)}>
+                      Publishing Policy
+                    </Link>
+                    <Link href="/content-policies/feedback-policy" className="block text-gray-600" onClick={() => setIsOpen(false)}>
+                      Feedback Policy
+                    </Link>
+                    <Link href="/content-policies/corrections-policy" className="block text-gray-600" onClick={() => setIsOpen(false)}>
+                      Corrections Policy
+                    </Link>
+                  </div>
+                </div>
+                
+                <div>
+                  <h3 className="text-sm font-medium text-gray-500 uppercase tracking-wide mb-2">Work Policies</h3>
+                  <div className="space-y-2 ml-4">
+                    <Link href="/work-policies/diversity-policy" className="block text-gray-600" onClick={() => setIsOpen(false)}>
+                      Diversity Policy
+                    </Link>
+                    <Link href="/work-policies/ethics-policy" className="block text-gray-600" onClick={() => setIsOpen(false)}>
+                      Ethics Policy
+                    </Link>
+                    <Link href="/work-policies/staffing-report" className="block text-gray-600" onClick={() => setIsOpen(false)}>
+                      Staffing Report
+                    </Link>
+                  </div>
+                </div>
               </div>
             </SheetContent>
           </Sheet>
