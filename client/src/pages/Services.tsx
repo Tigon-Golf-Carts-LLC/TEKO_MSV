@@ -126,7 +126,7 @@ export default function Services() {
             </Button>
           </div>
           <div className="text-gray-600 space-y-1">
-            <p><strong>Phone:</strong> 1-800-TEKO-MSV (1-800-835-6678)</p>
+            <p><strong>Phone:</strong> <a href="tel:1-844-847-9438" className="hover:text-teko-blue transition-colors">1-844-847-9438</a></p>
             <p><strong>Email:</strong> info@tekomsv.com</p>
           </div>
         </div>

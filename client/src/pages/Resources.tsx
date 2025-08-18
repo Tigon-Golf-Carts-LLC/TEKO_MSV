@@ -65,7 +65,7 @@ export default function Resources() {
     {
       title: "Emergency Support",
       description: "24/7 emergency assistance",
-      contact: "1-800-TEKO-MSV",
+      contact: "1-844-847-9438",
       icon: Phone
     },
     {
@@ -232,7 +232,9 @@ export default function Resources() {
             </Button>
           </div>
           <div className="space-y-2">
-            <p className="text-2xl font-bold">1-800-TEKO-MSV</p>
+            <p className="text-2xl font-bold">
+              <a href="tel:1-844-847-9438" className="hover:text-gray-200 transition-colors">1-844-847-9438</a>
+            </p>
             <p className="opacity-90">Professional Support Available 24/7</p>
             <p className="text-sm opacity-75">resources@tekomsv.com</p>
           </div>

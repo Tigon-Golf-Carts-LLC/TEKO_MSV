@@ -220,7 +220,7 @@ export default function Safety() {
         </p>
         <div className="space-y-4">
           <div className="space-y-2 text-gray-600">
-            <p><strong>Safety Department:</strong> 1-800-TEKO-MSV (1-800-835-6678)</p>
+            <p><strong>Safety Department:</strong> <a href="tel:1-844-847-9438" className="hover:text-teko-blue transition-colors">1-844-847-9438</a></p>
             <p><strong>Email:</strong> safety@tekomsv.com</p>
             <p><strong>Emergency Support:</strong> Available 24/7 for safety-related concerns</p>
           </div>

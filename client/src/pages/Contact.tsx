@@ -40,8 +40,8 @@ export default function Contact() {
     {
       icon: Phone,
       title: "Call Us",
-      primary: "1-800-TEKO-MSV",
-      secondary: "(1-800-835-6678)",
+      primary: "1-844-847-9438",
+      secondary: "",
       description: "Speak directly with our fleet specialists"
     },
     {
@@ -103,7 +103,15 @@ export default function Contact() {
               <CardTitle className="text-teko-navy">{method.title}</CardTitle>
             </CardHeader>
             <CardContent className="space-y-2">
-              <p className="font-semibold text-teko-blue">{method.primary}</p>
+              {method.title === "Call Us" ? (
+                <p className="font-semibold text-teko-blue">
+                  <a href="tel:1-844-847-9438" className="hover:text-teko-orange transition-colors">
+                    {method.primary}
+                  </a>
+                </p>
+              ) : (
+                <p className="font-semibold text-teko-blue">{method.primary}</p>
+              )}
               <p className="text-gray-600">{method.secondary}</p>
               <p className="text-sm text-gray-500">{method.description}</p>
             </CardContent>
@@ -264,7 +272,9 @@ export default function Contact() {
           Our professional team is standing by to help you find the perfect medium speed vehicle solution.
         </p>
         <div className="space-y-2">
-          <p className="text-2xl font-bold">1-800-TEKO-MSV</p>
+          <p className="text-2xl font-bold">
+            <a href="tel:1-844-847-9438" className="hover:text-gray-200 transition-colors">1-844-847-9438</a>
+          </p>
           <p className="opacity-90">Professional consultation available now</p>
         </div>
       </section>

@@ -30,7 +30,7 @@ export default function FAQ() {
         },
         {
           q: "What are TEKO MSV's business hours?",
-          a: "We're open Monday-Friday: 8:00 AM - 6:00 PM EST, and Saturday: 9:00 AM - 4:00 PM EST. Contact us at 1-800-TEKO-MSV or info@tekomsv.com for immediate assistance."
+          a: "We're open Monday-Friday: 8:00 AM - 6:00 PM EST, and Saturday: 9:00 AM - 4:00 PM EST. Contact us at 1-844-847-9438 or info@tekomsv.com for immediate assistance."
         }
       ]
     },
@@ -116,7 +116,7 @@ export default function FAQ() {
       questions: [
         {
           q: "How can I contact customer support?",
-          a: "You can reach us at 1-800-TEKO-MSV (1-800-835-6678), email info@tekomsv.com, or visit our website contact form. We provide dedicated account managers for fleet clients and 24/7 emergency support."
+          a: "You can reach us at 1-844-847-9438, email info@tekomsv.com, or visit our website contact form. We provide dedicated account managers for fleet clients and 24/7 emergency support."
         },
         {
           q: "Do you offer technical support?",

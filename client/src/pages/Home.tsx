@@ -273,8 +273,9 @@ export default function Home() {
                   </div>
                   <div className="ml-4">
                     <h4 className="font-semibold text-white">Phone</h4>
-                    <p className="text-blue-100">1-800-TEKO-MSV</p>
-                    <p className="text-blue-100">(1-800-835-6678)</p>
+                    <p className="text-blue-100">
+                      <a href="tel:1-844-847-9438" className="hover:text-teko-orange transition-colors">1-844-847-9438</a>
+                    </p>
                   </div>
                 </div>
                 
