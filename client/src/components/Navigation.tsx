@@ -20,7 +20,7 @@ export default function Navigation() {
       <img 
         src="/teko-logo.png" 
         alt="TEKO MSV Logo" 
-        className="h-8 w-auto"
+        className="h-24 w-auto"
       />
     </div>
   );
