@@ -59,16 +59,12 @@ export default function Home() {
               TEKO MSV is developing innovative fleet solutions for modern business needs.
             </p>
             
-            <div className="space-y-4 sm:space-y-0 sm:space-x-4 sm:flex sm:justify-center">
+            <div className="flex justify-center">
               <Button asChild size="lg" className="bg-teko-orange hover:bg-orange-600 !text-blue-800 font-semibold transform hover:scale-105 transition-all duration-200">
                 <a href="https://tigongolfcarts.com/inventory" target="_blank" rel="noopener noreferrer" className="!text-blue-800">
                   <ExternalLink className="mr-3 h-5 w-5" />
                   Visit this site for other Medium Speed Vehicles
                 </a>
-              </Button>
-              
-              <Button variant="outline" size="lg" className="border-white text-white hover:bg-white hover:text-teko-blue">
-                <a href="#about">Learn More About TEKO MSV</a>
               </Button>
             </div>
           </div>
