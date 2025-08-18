@@ -60,8 +60,8 @@ export default function Home() {
             </p>
             
             <div className="space-y-4 sm:space-y-0 sm:space-x-4 sm:flex sm:justify-center">
-              <Button asChild size="lg" className="bg-teko-orange hover:bg-orange-600 text-blue-800 font-semibold transform hover:scale-105 transition-all duration-200">
-                <a href="https://tigongolfcarts.com/inventory" target="_blank" rel="noopener noreferrer">
+              <Button asChild size="lg" className="bg-teko-orange hover:bg-orange-600 !text-blue-800 font-semibold transform hover:scale-105 transition-all duration-200">
+                <a href="https://tigongolfcarts.com/inventory" target="_blank" rel="noopener noreferrer" className="!text-blue-800">
                   <ExternalLink className="mr-3 h-5 w-5" />
                   Visit this site for other Medium Speed Vehicles
                 </a>
