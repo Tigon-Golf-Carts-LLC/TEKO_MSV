@@ -5,9 +5,10 @@ import { Truck, Settings, Shield, Clock, MapPin, Users } from 'lucide-react';
 
 export default function Services() {
   useSEO({
-    title: "Professional Medium Speed Vehicle Services - Fleet Management & Rental",
-    description: "Comprehensive medium speed vehicle services including fleet management, rental programs, storage, delivery, and maintenance. Professional solutions for commercial applications nationwide.",
-    keywords: "medium speed vehicle services, fleet management, vehicle rental, commercial vehicle solutions, professional transportation services"
+    title: "Professional Medium Speed Vehicle Services",
+    description: "Comprehensive fleet management, rental programs, and maintenance solutions for commercial medium speed vehicles nationwide. Call 1-844-844-6638.",
+    keywords: "medium speed vehicle services, fleet management, vehicle rental, commercial vehicle solutions, professional transportation services",
+    ogImage: "/teko-logo.png"
   });
 
   const services = [

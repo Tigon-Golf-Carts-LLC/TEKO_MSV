@@ -2,9 +2,10 @@ import { useSEO } from '@/hooks/use-seo';
 
 export default function About() {
   useSEO({
-    title: "About TEKO Medium Speed Vehicles - Professional Fleet Solutions",
-    description: "Learn about TEKO MSV's commitment to excellence in medium speed vehicles, fleet management, and professional transportation solutions across the United States.",
-    keywords: "about teko medium speed vehicles, company history, professional fleet solutions, medium speed vehicle experts, commercial vehicle specialists"
+    title: "About TEKO Medium Speed Vehicles",
+    description: "Discover TEKO MSV's commitment to excellence in medium speed vehicles and professional transportation solutions. Call 1-844-844-6638.",
+    keywords: "about teko medium speed vehicles, company history, professional fleet solutions, medium speed vehicle experts, commercial vehicle specialists",
+    ogImage: "/teko-logo.png"
   });
 
   return (

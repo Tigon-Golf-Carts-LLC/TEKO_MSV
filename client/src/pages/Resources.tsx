@@ -5,9 +5,10 @@ import { Download, FileText, BookOpen, Video, Users, Phone } from 'lucide-react'
 
 export default function Resources() {
   useSEO({
-    title: "Resources & Support - TEKO Medium Speed Vehicles Documentation",
-    description: "Access comprehensive resources, documentation, training materials, and support guides for TEKO MSV medium speed vehicles and fleet management services.",
-    keywords: "medium speed vehicle resources, fleet management documentation, vehicle training materials, professional support guides"
+    title: "Resources & Support",
+    description: "Access comprehensive documentation, training materials, and support guides for TEKO MSV medium speed vehicles and fleet management. Call 1-844-844-6638.",
+    keywords: "medium speed vehicle resources, fleet management documentation, vehicle training materials, professional support guides",
+    ogImage: "/teko-logo.png"
   });
 
   const resourceCategories = [

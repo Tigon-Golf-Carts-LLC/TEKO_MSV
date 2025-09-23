@@ -13,10 +13,11 @@ export default function Home() {
   const { toast } = useToast();
   
   useSEO({
-    title: "TEKO Medium Speed Vehicles - Coming Soon | Professional MSV Solutions",
-    description: "TEKO Medium Speed Vehicles - Professional medium speed vehicle solutions coming soon. Industry-leading MSV technology and services for your business needs.",
+    title: "TEKO Medium Speed Vehicles",
+    description: "Professional medium speed vehicle solutions with industry-leading MSV technology for your business needs. Call 1-844-844-6638.",
     keywords: "teko medium speed vehicles, medium speed vehicles, TEKO MSV, commercial vehicles, fleet solutions",
-    canonical: "https://tekomsv.com"
+    canonical: "https://tekomsv.com",
+    ogImage: "/teko-logo.png"
   });
 
   const handleSubscription = (e: React.FormEvent) => {

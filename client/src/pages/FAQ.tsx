@@ -6,9 +6,10 @@ import { HelpCircle, Phone, Mail } from 'lucide-react';
 
 export default function FAQ() {
   useSEO({
-    title: "Frequently Asked Questions - TEKO Medium Speed Vehicles",
-    description: "Get answers to common questions about TEKO MSV medium speed vehicles, fleet management services, rental programs, and professional transportation solutions.",
-    keywords: "teko medium speed vehicles FAQ, fleet management questions, vehicle rental FAQ, professional vehicle services questions"
+    title: "Frequently Asked Questions",
+    description: "Get answers to common questions about TEKO MSV medium speed vehicles, fleet management services, and rental programs. Call 1-844-844-6638.",
+    keywords: "teko medium speed vehicles FAQ, fleet management questions, vehicle rental FAQ, professional vehicle services questions",
+    ogImage: "/teko-logo.png"
   });
 
   const faqCategories = [

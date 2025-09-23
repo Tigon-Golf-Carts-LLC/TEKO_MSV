@@ -6,9 +6,10 @@ import { Check, Star } from 'lucide-react';
 
 export default function Pricing() {
   useSEO({
-    title: "Medium Speed Vehicle Pricing - Competitive Fleet Solutions",
-    description: "Transparent pricing for TEKO MSV medium speed vehicles, fleet management services, and rental programs. Flexible daily, weekly, monthly, and long-term options available.",
-    keywords: "medium speed vehicle pricing, fleet rental rates, commercial vehicle costs, professional vehicle pricing, fleet management pricing"
+    title: "Medium Speed Vehicle Pricing",
+    description: "Transparent, competitive pricing for medium speed vehicle rentals and fleet management services with flexible terms. Call 1-844-844-6638.",
+    keywords: "medium speed vehicle pricing, fleet rental rates, commercial vehicle costs, professional vehicle pricing, fleet management pricing",
+    ogImage: "/teko-logo.png"
   });
 
   const rentalPlans = [

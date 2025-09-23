@@ -6,9 +6,10 @@ import { Shield, Zap, Users, Wrench } from 'lucide-react';
 
 export default function Fleet() {
   useSEO({
-    title: "Professional Medium Speed Vehicle Fleet - Commercial Grade Solutions",
-    description: "Explore TEKO MSV's professional medium speed vehicle fleet featuring safety-certified, commercial-grade vehicles for all business applications with comprehensive support.",
-    keywords: "medium speed vehicle fleet, commercial vehicles, professional fleet solutions, business vehicles, industrial transportation"
+    title: "Professional Medium Speed Vehicle Fleet",
+    description: "Safety-certified, commercial-grade medium speed vehicles for all business applications with comprehensive support and training. Call 1-844-844-6638.",
+    keywords: "medium speed vehicle fleet, commercial vehicles, professional fleet solutions, business vehicles, industrial transportation",
+    ogImage: "/teko-logo.png"
   });
 
   const fleetCategories = [

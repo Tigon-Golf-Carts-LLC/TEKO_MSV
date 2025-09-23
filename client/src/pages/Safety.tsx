@@ -5,9 +5,10 @@ import { Shield, Award, CheckCircle, AlertTriangle, Users, Wrench } from 'lucide
 
 export default function Safety() {
   useSEO({
-    title: "Medium Speed Vehicle Safety Standards - Professional Certification",
-    description: "TEKO MSV maintains the highest safety standards for medium speed vehicles with comprehensive certification, training, and compliance programs for commercial applications.",
-    keywords: "medium speed vehicle safety, commercial vehicle safety standards, professional vehicle certification, fleet safety compliance"
+    title: "Medium Speed Vehicle Safety Excellence",
+    description: "Industry-leading safety standards and comprehensive certification programs for medium speed vehicles with professional training and compliance. Call 1-844-844-6638.",
+    keywords: "medium speed vehicle safety, commercial vehicle safety standards, professional vehicle certification, fleet safety compliance",
+    ogImage: "/teko-logo.png"
   });
 
   const safetyFeatures = [

@@ -1,7 +1,15 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { AlertCircle } from "lucide-react";
+import { useSEO } from '@/hooks/use-seo';
 
 export default function NotFound() {
+  useSEO({
+    title: "404 Page Not Found",
+    description: "The page you're looking for could not be found. Return to our main site for professional medium speed vehicle solutions. Call 1-844-844-6638.",
+    keywords: "404 error, page not found, teko medium speed vehicles",
+    ogImage: "/teko-logo.png"
+  });
+
   return (
     <div className="min-h-screen w-full flex items-center justify-center bg-gray-50">
       <Card className="w-full max-w-md mx-4">

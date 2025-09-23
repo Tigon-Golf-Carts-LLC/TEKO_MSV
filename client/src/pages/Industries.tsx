@@ -5,9 +5,10 @@ import { Building2, GraduationCap, Hospital, Factory, Shield, Briefcase } from '
 
 export default function Industries() {
   useSEO({
-    title: "Industries Served - Medium Speed Vehicle Solutions by Sector",
-    description: "TEKO MSV serves diverse industries with specialized medium speed vehicle solutions including healthcare, education, government, manufacturing, and commercial applications.",
-    keywords: "medium speed vehicles by industry, commercial vehicle applications, healthcare transportation, educational vehicle solutions, government fleet services"
+    title: "Industries We Serve",
+    description: "Specialized medium speed vehicle solutions for healthcare, education, government, manufacturing, and commercial industries nationwide. Call 1-844-844-6638.",
+    keywords: "medium speed vehicles by industry, commercial vehicle applications, healthcare transportation, educational vehicle solutions, government fleet services",
+    ogImage: "/teko-logo.png"
   });
 
   const industries = [

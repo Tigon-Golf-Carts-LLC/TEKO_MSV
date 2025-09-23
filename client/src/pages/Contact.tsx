@@ -9,9 +9,10 @@ import { useState } from 'react';
 
 export default function Contact() {
   useSEO({
-    title: "Contact TEKO Medium Speed Vehicles - Professional Fleet Solutions",
-    description: "Contact TEKO MSV for medium speed vehicle consultations, fleet management services, and professional transportation solutions. Call 1-800-TEKO-MSV or email info@tekomsv.com",
-    keywords: "contact teko medium speed vehicles, fleet consultation, professional vehicle services, medium speed vehicle contact"
+    title: "Contact TEKO Medium Speed Vehicles",
+    description: "Get expert medium speed vehicle consultations and fleet management services from TEKO MSV specialists. Call 1-844-844-6638.",
+    keywords: "contact teko medium speed vehicles, fleet consultation, professional vehicle services, medium speed vehicle contact",
+    ogImage: "/teko-logo.png"
   });
 
   const [formData, setFormData] = useState({
