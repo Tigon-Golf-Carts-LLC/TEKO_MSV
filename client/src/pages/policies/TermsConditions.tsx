@@ -3,10 +3,11 @@ import { useSEO } from '@/hooks/use-seo';
 
 export default function TermsConditions() {
   useSEO({
-    title: "Terms & Conditions | TEKO Medium Speed Vehicles",
-    description: "Terms and conditions for TEKO Medium Speed Vehicles services, outlining user responsibilities, service descriptions, and liability limitations.",
+    title: "Terms & Conditions",
+    description: "Clear terms and conditions for TEKO MSV services with transparent user responsibilities and service guidelines for your protection. Call 1-844-844-6638.",
     keywords: "terms conditions, TEKO MSV, medium speed vehicles, legal terms",
-    canonical: "https://tekomsv.com/policies/terms-conditions"
+    canonical: "https://tekomsv.com/policies/terms-conditions",
+    ogImage: "/teko-logo.png"
   });
 
   return (

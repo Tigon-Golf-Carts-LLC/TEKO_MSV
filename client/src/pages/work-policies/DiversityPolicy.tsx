@@ -3,10 +3,11 @@ import { useSEO } from '@/hooks/use-seo';
 
 export default function DiversityPolicy() {
   useSEO({
-    title: "Diversity Policy | TEKO Medium Speed Vehicles",
-    description: "TEKO MSV diversity policy promoting equal opportunity, inclusion, and diversity in workplace practices and business operations.",
+    title: "Diversity Policy",
+    description: "Equal opportunity employment and inclusive workplace practices at TEKO MSV fostering diversity and innovation through varied perspectives. Call 1-844-844-6638.",
     keywords: "diversity policy, equal opportunity, inclusion, TEKO MSV, workplace diversity",
-    canonical: "https://tekomsv.com/work-policies/diversity-policy"
+    canonical: "https://tekomsv.com/work-policies/diversity-policy",
+    ogImage: "/teko-logo.png"
   });
 
   return (

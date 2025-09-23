@@ -3,10 +3,11 @@ import { useSEO } from '@/hooks/use-seo';
 
 export default function DeliveryPolicy() {
   useSEO({
-    title: "Delivery Policy | TEKO Medium Speed Vehicles",
-    description: "TEKO MSV delivery policy covering shipping options, delivery timelines, and logistics for medium speed vehicle fleet solutions.",
+    title: "Delivery Policy",
+    description: "Comprehensive delivery services with safe, timely transportation for TEKO MSV medium speed vehicles and fleet deployments. Call 1-844-844-6638.",
     keywords: "delivery policy, shipping, TEKO MSV, vehicle delivery, fleet logistics",
-    canonical: "https://tekomsv.com/service-policies/delivery-policy"
+    canonical: "https://tekomsv.com/service-policies/delivery-policy",
+    ogImage: "/teko-logo.png"
   });
 
   return (

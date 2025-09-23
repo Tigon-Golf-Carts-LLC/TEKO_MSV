@@ -3,10 +3,11 @@ import { useSEO } from '@/hooks/use-seo';
 
 export default function StoragePolicy() {
   useSEO({
-    title: "Storage Policy | TEKO Medium Speed Vehicles",
-    description: "TEKO MSV storage policy covering vehicle storage services, security measures, and facility management for fleet solutions.",
+    title: "Storage Policy",
+    description: "Secure vehicle storage solutions with climate-controlled facilities and 24/7 monitoring for TEKO MSV fleet protection. Call 1-844-844-6638.",
     keywords: "storage policy, vehicle storage, fleet storage, TEKO MSV, secure storage",
-    canonical: "https://tekomsv.com/service-policies/storage-policy"
+    canonical: "https://tekomsv.com/service-policies/storage-policy",
+    ogImage: "/teko-logo.png"
   });
 
   return (

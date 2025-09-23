@@ -3,10 +3,11 @@ import { useSEO } from '@/hooks/use-seo';
 
 export default function PublishingPolicy() {
   useSEO({
-    title: "Publishing Policy | TEKO Medium Speed Vehicles",
-    description: "TEKO MSV publishing policy governing content creation, approval processes, and quality standards for all company communications.",
+    title: "Publishing Policy",
+    description: "Professional content creation and quality standards for all TEKO MSV communications with rigorous approval processes. Call 1-844-844-6638.",
     keywords: "publishing policy, content standards, TEKO MSV, communication guidelines",
-    canonical: "https://tekomsv.com/content-policies/publishing-policy"
+    canonical: "https://tekomsv.com/content-policies/publishing-policy",
+    ogImage: "/teko-logo.png"
   });
 
   return (

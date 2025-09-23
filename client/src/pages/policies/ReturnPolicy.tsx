@@ -3,10 +3,11 @@ import { useSEO } from '@/hooks/use-seo';
 
 export default function ReturnPolicy() {
   useSEO({
-    title: "Return Policy | TEKO Medium Speed Vehicles",
-    description: "TEKO MSV return policy outlining vehicle return procedures, refund terms, and eligibility requirements for professional fleet solutions.",
+    title: "Return Policy",
+    description: "Transparent vehicle return procedures and customer satisfaction guarantees for TEKO MSV fleet solutions with fair refund terms. Call 1-844-844-6638.",
     keywords: "return policy, TEKO MSV, vehicle returns, refunds, medium speed vehicles",
-    canonical: "https://tekomsv.com/policies/return-policy"
+    canonical: "https://tekomsv.com/policies/return-policy",
+    ogImage: "/teko-logo.png"
   });
 
   return (

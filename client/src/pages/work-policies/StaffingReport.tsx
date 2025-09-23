@@ -3,10 +3,11 @@ import { useSEO } from '@/hooks/use-seo';
 
 export default function StaffingReport() {
   useSEO({
-    title: "Staffing Report | TEKO Medium Speed Vehicles",
-    description: "TEKO MSV staffing report providing transparency about workforce composition, employment practices, and organizational structure.",
+    title: "Staffing Report",
+    description: "Transparent workforce composition and employment practices at TEKO MSV with detailed organizational structure and diversity initiatives. Call 1-844-844-6638.",
     keywords: "staffing report, workforce composition, employment data, TEKO MSV, organizational structure",
-    canonical: "https://tekomsv.com/work-policies/staffing-report"
+    canonical: "https://tekomsv.com/work-policies/staffing-report",
+    ogImage: "/teko-logo.png"
   });
 
   return (

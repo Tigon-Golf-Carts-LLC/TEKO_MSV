@@ -3,10 +3,11 @@ import { useSEO } from '@/hooks/use-seo';
 
 export default function PrivacyPolicy() {
   useSEO({
-    title: "Privacy Policy | TEKO Medium Speed Vehicles",
-    description: "TEKO MSV privacy policy explaining how we collect, use, and protect your personal information and data security measures.",
+    title: "Privacy Policy",
+    description: "Comprehensive privacy protection and data security measures for TEKO MSV customers with transparent information handling policies. Call 1-844-844-6638.",
     keywords: "privacy policy, data protection, TEKO MSV, personal information, data security",
-    canonical: "https://tekomsv.com/policies/privacy-policy"
+    canonical: "https://tekomsv.com/policies/privacy-policy",
+    ogImage: "/teko-logo.png"
   });
 
   return (

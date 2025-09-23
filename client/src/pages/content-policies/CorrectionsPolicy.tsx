@@ -3,10 +3,11 @@ import { useSEO } from '@/hooks/use-seo';
 
 export default function CorrectionsPolicy() {
   useSEO({
-    title: "Corrections Policy | TEKO Medium Speed Vehicles",
-    description: "TEKO MSV corrections policy detailing procedures for identifying, reporting, and correcting errors in published content and documentation.",
+    title: "Corrections Policy",
+    description: "Reliable error identification and correction procedures for accurate TEKO MSV documentation and content integrity. Call 1-844-844-6638.",
     keywords: "corrections policy, error reporting, content accuracy, TEKO MSV, documentation",
-    canonical: "https://tekomsv.com/content-policies/corrections-policy"
+    canonical: "https://tekomsv.com/content-policies/corrections-policy",
+    ogImage: "/teko-logo.png"
   });
 
   return (

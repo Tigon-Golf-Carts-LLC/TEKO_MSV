@@ -3,10 +3,11 @@ import { useSEO } from '@/hooks/use-seo';
 
 export default function FeedbackPolicy() {
   useSEO({
-    title: "Feedback Policy | TEKO Medium Speed Vehicles",
-    description: "TEKO MSV feedback policy outlining how we collect, process, and respond to customer feedback to improve our services.",
+    title: "Feedback Policy",
+    description: "Comprehensive customer feedback collection and response system for continuous service improvement at TEKO MSV. Call 1-844-844-6638.",
     keywords: "feedback policy, customer feedback, TEKO MSV, service improvement, customer service",
-    canonical: "https://tekomsv.com/content-policies/feedback-policy"
+    canonical: "https://tekomsv.com/content-policies/feedback-policy",
+    ogImage: "/teko-logo.png"
   });
 
   return (
